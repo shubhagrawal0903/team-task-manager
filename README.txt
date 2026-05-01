@@ -3,8 +3,8 @@ TASKFLOW - TEAM TASK MANAGER
 Full-Stack Web Application Assignment Submission
 ================================================================
 
-LIVE URL: [Add after Railway deployment]
-GITHUB REPO: [Add your GitHub repo link]
+LIVE URL: [https://team-task-manager-production-49f6.up.railway.app]
+GITHUB REPO: [https://github.com/shubhagrawal0903/team-task-manager]
 
 ----------------------------------------------------------------
 PROJECT OVERVIEW
